@@ -1,0 +1,67 @@
+body {
+    font-family: "Courier New", monospace;
+    background-color: #f0f4ff;
+    background-image:
+        linear-gradient(#dce4ff 1px, transparent 1px),
+        linear-gradient(90deg, #dce4ff 1px, transparent 1px);
+    background-size: 40px 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+form {
+    background-color: #ffffff;
+    padding: 25px 30px;
+    border-radius: 10px;
+    border: 2px solid #2b4eff;
+    box-shadow: 0 8px 20px rgba(43, 78, 255, 0.2);
+    width: 260px;
+}
+
+
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 14px;
+    border: 2px solid #b3c1ff;
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+
+input[type="number"]:focus {
+    outline: none;
+    border-color: #2b4eff;
+    background-color: #f5f7ff;
+}
+
+
+input[type="button"] {
+    width: 100%;
+    padding: 10px;
+    background-color: #2b4eff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+input[type="button"]:hover {
+    background-color: #1f36b3;
+}
+
+
+#output {
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    color: #2b4eff;
+}
